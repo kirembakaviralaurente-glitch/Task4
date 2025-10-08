@@ -17,6 +17,12 @@ public class course {
     public void adduniversity(university univadd) {
         univ.add(univadd);
     }
+    public void removeFirstUniversity() {
+        if (!univ.isEmpty()) {
+            univ.remove(0);
+        }
+    }
+
 
     public void displayuniversityinformation() {
         System.out.println("Course Id: " + courseId);
