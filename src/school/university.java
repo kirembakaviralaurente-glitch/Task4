@@ -6,6 +6,10 @@ public class university {
     String email;
     int phone;
     public university(String name, String address, String email, int phone) {
+
+        if (phone < 100000) {
+            System.out.println("Phone too short!");
+        }
         this.name = name;
         this.address = address;
         this.email = email;
