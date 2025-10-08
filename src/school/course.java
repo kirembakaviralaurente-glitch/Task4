@@ -9,6 +9,9 @@ public class course {
     List<university> univ;
 
     public course(int courseId, String courseName) {
+        if (courseName.length() < 2) {
+            System.out.println("Course name too short!");
+        }
         this.courseId = courseId;
         this.courseName = courseName;
         univ = new ArrayList<>();
