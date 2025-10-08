@@ -17,6 +17,9 @@ public class course {
     public void adduniversity(university univadd) {
         univ.add(univadd);
     }
+    public void logCourse() {
+        System.out.println("Logging: " + courseName);
+    }
 
     public void displayuniversityinformation() {
         System.out.println("Course Id: " + courseId);
