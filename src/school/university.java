@@ -6,13 +6,14 @@ public class university {
     String email;
     int phone;
     public university(String name, String address, String email, int phone) {
+        if (!email.contains("@")) {
+            System.out.println("Invalid email!");
+        }
         this.name = name;
         this.address = address;
         this.email = email;
         this.phone = phone;
-        if (!email.contains("@")) {
-            System.out.println("Invalid email!");
-        }
+
     }
     public void ShowuniversityInformation() {
         System.out.println("University Name: " + name);
