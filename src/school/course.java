@@ -19,6 +19,7 @@ public class course {
     }
 
     public void displayuniversityinformation() {
+        System.out.println("=== COURSE INFO ===");
         System.out.println("Course Id: " + courseId);
         System.out.println("Course Name: " + courseName);
         for (university a : univ) {
