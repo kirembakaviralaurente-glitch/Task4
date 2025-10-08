@@ -12,6 +12,7 @@ public class university {
         this.phone = phone;
     }
     public void ShowuniversityInformation() {
+        System.out.println("-------------");
         System.out.println("University Name: " + name);
         System.out.println("Address: " + address);
         System.out.println("Email: " + email);
