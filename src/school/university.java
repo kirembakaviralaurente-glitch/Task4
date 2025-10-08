@@ -1,6 +1,6 @@
 package school;
 
-public class university {
+public class university implements java.io.Serializable {
     String name;
     String address;
     String email;
