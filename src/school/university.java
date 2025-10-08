@@ -9,6 +9,10 @@ public class university {
         if (!email.contains("@")) {
             System.out.println("Invalid email!");
         }
+        if (phone < 100000) {
+            System.out.println("Phone too short!");
+        }
+
         this.name = name;
         this.address = address;
         this.email = email;
