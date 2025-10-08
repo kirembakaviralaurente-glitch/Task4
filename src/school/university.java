@@ -10,6 +10,9 @@ public class university {
         this.address = address;
         this.email = email;
         this.phone = phone;
+        if (!email.contains("@")) {
+            System.out.println("Invalid email!");
+        }
     }
     public void ShowuniversityInformation() {
         System.out.println("University Name: " + name);
