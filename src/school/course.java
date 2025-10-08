@@ -27,6 +27,7 @@ public class course {
     public void displayuniversityinformation() {
         System.out.println("Course Id: " + courseId);
         System.out.println("Course Name: " + courseName);
+        System.out.println("Total universities: " + univ.size());
         for (university a : univ) {
             a.ShowuniversityInformation();
         }
